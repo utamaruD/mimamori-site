@@ -24,7 +24,7 @@ GitHub Pages で公開する、紹介ページ・プライバシーポリシー�
 ## 公開する前に確かめること
 
 - お問い合わせ先はカレまると同じ utapaso@gmail.com にしてある。別にするなら `privacy.html` と `support.html` を直す
-- 公開後は `index.html` の「iPhone 向けに近日公開予定です。」を App Store へのリンクに変える
+- `index.html` に App Store へのリンク（「無料」と書いてある）を入れてある。有料にするときは直す
 
 ## 公開したら
 
